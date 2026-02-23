@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CocinArte | Alta Gastronomía Convertida en Arte</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat', sans-serif;
+color:#111;
+background:#fff;
+line-height:1.6;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+nav{
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.8);
+padding:15px 0;
+z-index:1000;
+}
+
+nav .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:300;
+}
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1544025162-d76694265947') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+margin:10px;
+border:1px solid gold;
+color:gold;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+background:gold;
+color:black;
+}
+
+section{
+padding:100px 0;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.experiences{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+border:1px solid #ddd;
+padding:30px;
+transition:0.3s;
+}
+
+.card:hover{
+background:black;
+color:white;
+transform:translateY(-5px);
+}
+
+.ingredients{
+background:black;
+color:white;
+text-align:center;
+}
+
+.ingredients ul{
+list-style:none;
+margin-top:20px;
+}
+
+.ingredients li{
+margin:10px 0;
+color:gold;
+}
+
+.value{
+text-align:center;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:black;
+color:white;
+cursor:pointer;
+}
+
+footer{
+background:black;
+color:gold;
+text-align:center;
+padding:20px 0;
+}
+
+@media(max-width:768px){
+
+.about,
+.contact{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container">
+<h2 style="color:gold;">CocinArte</h2>
+<div>
+<a href="#">Inicio</a>
+<a href="#">Experiencias</a>
+<a href="#">Nosotros</a>
+<a href="#">Contacto</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Alta cocina. Arte puro. Experiencias irrepetibles.</h1>
+<p>Gastronomía premium convertida en arte sensorial.</p>
+<a href="#" class="btn">Descubrir Experiencias</a>
+<a href="#" class="btn">Solicitar Propuesta</a>
+</div>
+</section>
+
+<section>
+<div class="container about">
+<div>
+<h2>Sobre Nosotros</h2>
+<p>CocinArte transforma la alta gastronomía en una experiencia artística única. Diseñamos momentos exclusivos para hoteles 5★, corporaciones y clientes VIP.</p>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" width="100%">
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center; margin-bottom:50px;">Experiencias</h2>
+<div class="experiences">
+<div class="card">
+<h3>Menús Degustación</h3>
+<p>6–12 pases de alta cocina artística.</p>
+</div>
+<div class="card">
+<h3>Experiencias Inmersivas</h3>
+<p>Arte, gastronomía y storytelling sensorial.</p>
+</div>
+<div class="card">
+<h3>Hoteles 5★</h3>
+<p>Pop-ups y colaboraciones exclusivas.</p>
+</div>
+<div class="card">
+<h3>Corporativo</h3>
+<p>Eventos ejecutivos y lanzamientos premium.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="ingredients">
+<div class="container">
+<h2>Ingredientes Exclusivos</h2>
+<ul>
+<li>Wagyu Japonés A5</li>
+<li>Caviar Kaluga Imperial</li>
+<li>Trufa Blanca de Alba</li>
+<li>Yubari King</li>
+</ul>
+</div>
+</section>
+
+<section class="value">
+<div class="container">
+<h2>Propuesta de Valor</h2>
+<p>Gastronomía convertida en arte. Experiencias diseñadas a medida. Exclusividad sin concesiones.</p>
+</div>
+</section>
+
+<section>
+<div class="container contact">
+<div>
+<h2>Contacto</h2>
+<form>
+<input type="text" placeholder="Nombre">
+<input type="email" placeholder="Email">
+<textarea rows="5" placeholder="Mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+</div>
+<div>
+<h3>Barcelona, España</h3>
+<p>Operativa nacional e internacional</p>
+<p>contacto@cocinarte-experience.com</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 CocinArte · Luxury Gastronomic Experience</p>
+</footer>
+
+</body>
+</html>
